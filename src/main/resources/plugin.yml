@@ -1,0 +1,5 @@
+name: StasisRod
+version: 1.0.0
+main: dev.stasisrod.StasisRodPlugin
+api-version: '1.21'
+description: Reel a fishing rod onto a pressure plate to hold it down until the rod is cast and reeled in again.
